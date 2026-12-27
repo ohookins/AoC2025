@@ -9,3 +9,5 @@ obj/*
 
 # Main binary executable
 main
+
+**/*.*.swp
